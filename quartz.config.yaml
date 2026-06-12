@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: commonplace.sahil.m
+  baseUrl: commonplace.sahil.im
   ignorePatterns:
     - private
     - templates
